@@ -24,7 +24,7 @@ The migration involved the following major stages:
 
 The following diagram illustrates the overall migration workflow.
 
-![NetBackup Primary Server Migration Workflow](images/migration-flow.jpg)
+![NetBackup Primary Server Migration Workflow](images/migration-flow.jpeg)
 
 ## Key Technologies and Concepts
 
